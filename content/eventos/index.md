@@ -22,6 +22,8 @@ items:
     image: "/media/eventos/20261113_SciFoo.jpg"
     image_alt: "Descripción de la imagen de Sci Foo Singapur 2026."
     presentation_url: "https://doi.org/10.5281/zenodo.23980460"
+    recording_url: "https://youtu.be/Ot9LSwQl6zI?si=-xAsxp-8EzP4N-kf"
+
 
   - date: "2026-11-12"
     place: "Colombia"
