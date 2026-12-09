@@ -6,6 +6,21 @@ type: "research"
 items:
 
   - date: "2026"
+    outlet: "Jesica Formoso, Nicolás Palopoli, Paz Miguez, Irene Vazano, Julián Buede, María Cristina Nanton, Debora I. Burín, Laura Ación"
+    title: "Cambios en los conocimientos, las prácticas y la importancia percibida de la Ciencia Abierta tras un programa de capacitación para las personas que investigan desde América Latina [Changes in Knowledge, Practices, and Perceived Importance of Open Science Following a Training Program for Latin American Researchers]"
+    summary: "La Ciencia Abierta ofrece un camino hacia una investigación más transparente y equitativa, pero las personas que investigan desde América Latina se enfrentan a barreras culturales, estructurales e institucionales para su adopción. Este estudio de métodos mixtos reveló que la capacitación específica puede mejorar el conocimiento, la implementación y la importancia percibida de las prácticas de Ciencia Abierta, lo que ayuda a reducir estos obstáculos."
+    categories_es:
+      - "Artículo científico"
+      - "Preprint"
+    links:
+      - label_es: "Artículo científico (2026)"
+        label_en: "Academic paper (2026)"
+        url: "https://www.irrodl.org/index.php/irrodl/article/view/9520"
+      - label_es: "Preprint (2025)"
+        label_en: "Preprint (2025)"
+        url: "https://doi.org/10.31222/osf.io/9pru8_v1"
+
+  - date: "2026"
     outlet: "Laura Acion, Laura Ascenzi, Alejandra Daniela Calero, Paola Castaño, Jesica Formoso, Patricia Andrea Loto, Paz Míguez, Francisco Palm, Nicolás Palopoli, Romina Pendino, Maria Angela Petrizzo Páez, Driselda Sánchez-Aguirre, Irene Vazano, Verónica Xhardez"
     title: "Más que una insignia de la NASA: MetaDocencia y el desarrollo de capacidades para comunidades de Ciencia Abierta en América Latina [More than a NASA Badge: MetaDocencia and Capacity Building for Open Science Communities in Latin America]"
     summary: "Este artículo explora cómo las comunidades de práctica de América Latina impulsan la Ciencia Abierta mediante el desarrollo de capacidades desde las bases y la redistribución de recursos. A partir de la adaptación de 2024 del curso Open Science 101 de la NASA, muestra cómo los esfuerzos impulsados por trabajo voluntario habilitan y, al mismo tiempo, limitan la participación equitativa y la sostenibilidad a largo plazo."
@@ -35,14 +50,6 @@ items:
     category_es: "Póster científico"
     url: "https://doi.org/10.5281/zenodo.17468649"
     btn: "https://doi.org/10.5281/zenodo.17468649"
-
-  - date: "2025"
-    outlet: "Jesica Formoso, Nicolás Palopoli, Paz Miguez, Irene Vazano, Julián Buede, María Cristina Nanton, Debora I. Burín, Laura Ación"
-    title: "Cambios en los conocimientos, las prácticas y la importancia percibida de la Ciencia Abierta tras un programa de capacitación para las personas que investigan desde América Latina [Changes in Knowledge, Practices, and Perceived Importance of Open Science Following a Training Program for Latin American Researchers]"
-    summary: "La Ciencia Abierta ofrece un camino hacia una investigación más transparente y equitativa, pero las personas que investigan desde América Latina se enfrentan a barreras culturales, estructurales e institucionales para su adopción. Este estudio de métodos mixtos reveló que la capacitación específica puede mejorar el conocimiento, la implementación y la importancia percibida de las prácticas de Ciencia Abierta, lo que ayuda a reducir estos obstáculos."
-    category_es: "Preprint"
-    url: "https://doi.org/10.31222/osf.io/9pru8_v1"
-    btn: "https://doi.org/10.31222/osf.io/9pru8_v1"
 
   - date: "2025"
     outlet: "Jesica Formoso, María Paz Míguez, Nicolás Palopoli, María Ángela Petrizzo, Laura Ación"
