@@ -6,6 +6,21 @@ type: "research"
 items:
 
   - date: "2026"
+    outlet: "Jesica Formoso, Nicolás Palopoli, Paz Miguez, Irene Vazano, Julián Buede, María Cristina Nanton, Debora I. Burín, Laura Ación"
+    title: "Changes in Knowledge, Practices, and Perceived Importance of Open Science Following a Training Program for Latin American Researchers"
+    summary: "Open Science offers a path toward more transparent and equitable research, yet Latin American researchers face cultural, structural, and institutional barriers to its adoption. This mixed-methods study found that targeted training can enhance knowledge, implementation, and perceived importance of Open Science practices, helping to reduce these obstacles."
+    categories_en:
+      - "Academic paper"
+      - "Preprint"
+    links:
+      - label_es: "Artículo científico (2026)"
+        label_en: "Academic paper (2026)"
+        url: "https://www.irrodl.org/index.php/irrodl/article/view/9520"
+      - label_es: "Preprint (2025)"
+        label_en: "Preprint (2025)"
+        url: "https://doi.org/10.31222/osf.io/9pru8_v1"
+
+  - date: "2026"
     outlet: "Laura Acion, Laura Ascenzi, Alejandra Daniela Calero, Paola Castaño, Jesica Formoso, Patricia Andrea Loto, Paz Míguez, Francisco Palm, Nicolás Palopoli, Romina Pendino, Maria Angela Petrizzo Páez, Driselda Sánchez-Aguirre, Irene Vazano, Verónica Xhardez"
     title: "More than a NASA Badge: MetaDocencia and Capacity Building for Open Science Communities in Latin America"
     summary: "This paper explores how Latin American communities of practice advance Open Science through grassroots capacity building and resource redistribution. Focusing on the 2024 adaptation of NASA’s Open Science 101, it shows how volunteer-driven efforts both enable and constrain equitable participation and long-term sustainability."
@@ -35,14 +50,6 @@ items:
     category_en: "Scientific poster"
     url: "https://doi.org/10.5281/zenodo.17468649"
     btn: "https://doi.org/10.5281/zenodo.17468649"
-
-  - date: "2025"
-    outlet: "Jesica Formoso, Nicolás Palopoli, Paz Miguez, Irene Vazano, Julián Buede, María Cristina Nanton, Debora I. Burín, Laura Ación"
-    title: "Changes in Knowledge, Practices, and Perceived Importance of Open Science Following a Training Program for Latin American Researchers"
-    summary: "Open Science offers a path toward more transparent and equitable research, yet Latin American researchers face cultural, structural, and institutional barriers to its adoption. This mixed-methods study found that targeted training can enhance knowledge, implementation, and perceived importance of Open Science practices, helping to reduce these obstacles."
-    category_en: "Preprint"
-    url: "https://doi.org/10.31222/osf.io/9pru8_v1"
-    btn: "https://doi.org/10.31222/osf.io/9pru8_v1"
 
   - date: "2025"
     outlet: "Jesica Formoso, María Paz Míguez, Nicolás Palopoli, María Ángela Petrizzo, Laura Ación"
