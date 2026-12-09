@@ -28,7 +28,7 @@ Mientras trabajamos en lo que se viene, les proponemos repasar todo lo bueno qu�
 
 ## Nos pasaron muchas cosas
 
-MetaDocencia nació el 16 de marzo de 2020 a partir de la iniciativa de 4 personas, a las que pronto se unió otra para constituir el actual [Equipo Coordinador](https://metadocencia.netlify.app/#equipo). Luego se sumarían más personas voluntarias, con 10 participantes **Colaboradores** y 5 miembros del **Equipo Asesor**, cuyos aportes a diario y en reuniones mensuales son esenciales para sostener las actividades de MetaDocencia. 
+MetaDocencia nació el 16 de marzo de 2020 a partir de la iniciativa de 4 personas, a las que pronto se unió otra para constituir el actual [Equipo Coordinador](/#equipo). Luego se sumarían más personas voluntarias, con 10 participantes **Colaboradores** y 5 miembros del **Equipo Asesor**, cuyos aportes a diario y en reuniones mensuales son esenciales para sostener las actividades de MetaDocencia. 
 
 Nuestros cursos despartaron el interés de más de **1200 docentes** de **20 países**. La gran mayoría de ellos se concentra en la Ciudad de Buenos Aires y alrededores, pero hemos compartido clases con docentes de todas las provincias de la Argentina. Como los materiales que proponemos son en español, y gracias a la presencia de hispanohablantes en todo el mundo, nuestro alcance excede a Latinoamérica. Ya han tomado cursos **más de 700 educadores** de Argentina, Uruguay, Bolivia, Chile, Perú, Costa Rica, México, España... pero también Estados Unidos, Francia, Canadá e Inglaterra. 
 
@@ -36,21 +36,21 @@ Los docentes que participaron de MetaDocencia dictan cursos **en todos los nivel
 
 ## Nos encontramos en muchos cursos
 
-Ya con presencia en la [web](https://metadocencia.netlify.app), en [Twitter](http://twitter.com/metadocencia) y con el [formulario de preinscripción](https://docs.google.com/forms/d/e/1FAIpQLSddnptIAMdRgJYH0Vm6cNrk63x5f969Rd4pbuoGKmDgN02xFw/viewform) publicado, el 27 de marzo se hizo la primera edición de nuestro curso insignia, [**Introducción al ABC para enseñar online**](https://metadocencia.netlify.app/cursos/abc-online/intro-abc/). Fueron ¡41 ediciones! de este curso hasta el 26/10/2020, 34 de ellas en su versión tradicional (494 participantes) y 7 adaptadas "a la carta" (137 participantes). 
+Ya con presencia en la [web](https://metadocencia.netlify.app), en [Twitter](http://twitter.com/metadocencia) y con el [formulario de preinscripción](https://docs.google.com/forms/d/e/1FAIpQLSddnptIAMdRgJYH0Vm6cNrk63x5f969Rd4pbuoGKmDgN02xFw/viewform) publicado, el 27 de marzo se hizo la primera edición de nuestro curso insignia, [**Introducción al ABC para enseñar online**](/cursos/abc-online/intro-abc/). Fueron ¡41 ediciones! de este curso hasta el 26/10/2020, 34 de ellas en su versión tradicional (494 participantes) y 7 adaptadas "a la carta" (137 participantes). 
 
-Además, dictamos 8 cursos abreviados **Cómo enseñar (y hacer otras cosas) on-line** para 88 participantes de [INTA](https://www.inta.gob.ar) y dos pilotos de nuevos cursos: el [**Taller de Zoom**](https://metadocencia.netlify.app/cursos/herramientas/zoom/) y el curso [Generando tutoriales interactivos con el paquete {learnr}](https://metadocencia.netlify.app/cursos/learnr/learnr/), este último, en el contexto de la conferencia *latinR*. 
+Además, dictamos 8 cursos abreviados **Cómo enseñar (y hacer otras cosas) on-line** para 88 participantes de [INTA](https://www.inta.gob.ar) y dos pilotos de nuevos cursos: el [**Taller de Zoom**](/cursos/herramientas/zoom/) y el curso [Generando tutoriales interactivos con el paquete {learnr}](/cursos/learnr/learnr/), este último, en el contexto de la conferencia *latinR*. 
 
 Durante cuatro jornadas de agosto de 2020, tres miembros del Equipo Coordinador dictamos el primer **Curso de Instructores The Carpentries por MetaDocencia**, destinado al "entrenamiento de entrenadores". Como resultado, 19 participantes fueron certificados como Instructores en el programa internacional [The Carpentries](https://carpentries.org/), que busca enseñar habilidades de programación y ciencia de datos para investigadores. 
 
 ## Tuvimos presencia online
 
-Nuestro sitio web aloja [**25 artículos originales**](https://metadocencia.netlify.app/#publicaciones) (5 de ellos en inglés) escritos durante 2020 por la comunidad de MetaDocencia. El primer *post* se publicó junto con el inicio de nuestros talleres, en marzo de 2020, y presentó las [Personas tipo para nuestros cursos de ABC](https://metadocencia.netlify.app/post/personas-tipo/). Los artículos reúnen **consejos, tutoriales, experiencias y opiniones**. Varios de estos artículos son publicaciones cruzadas en otras páginas: por ejemplo, [Desarrollando capacidades para enseñar ciencia de datos en América Latina](https://metadocencia.netlify.app/post/metadocenciainrstudio/) es la versión en español de nuestro post en inglés para el [blog de RStudio Education](https://education.rstudio.com/blog/2020/12/metadocencia/).
+Nuestro sitio web aloja [**25 artículos originales**](/#publicaciones) (5 de ellos en inglés) escritos durante 2020 por la comunidad de MetaDocencia. El primer *post* se publicó junto con el inicio de nuestros talleres, en marzo de 2020, y presentó las [Personas tipo para nuestros cursos de ABC](/post/personas-tipo-abc/). Los artículos reúnen **consejos, tutoriales, experiencias y opiniones**. Varios de estos artículos son publicaciones cruzadas en otras páginas: por ejemplo, [Desarrollando capacidades para enseñar ciencia de datos en América Latina](/post/metadocenciainrstudio/) es la versión en español de nuestro post en inglés para el [blog de RStudio Education](https://education.rstudio.com/blog/2020/12/metadocencia/).
 
 Las redes sociales fueron esenciales para amplificar nuestra propuesta. En noviembre de 2020 pasamos los 1000 *followers* en [Twitter](https://twitter.com/metadocencia). Terminamos el año con **1100 seguidores** y **superando los 500 tweets**. En nuestro [canal de YouTube](https://www.youtube.com/channel/UC85JQArB71zWBrUHyr1VV0w) tenemos **71 suscriptores** y hemos publicado **6 videos** que reunieron **1032 vistas**. Con 593 visualizaciones, nuestro video más popular es, por supuesto, el [Intro al ABC para enseñar online](https://youtu.be/ojh4KgV0p3g).
 
 Nuestro [espacio en Slack](https://w3id.org/metadocencia/slack) es el espacio virtual y abierto de encuentro para **376 participantes** de MetaDocencia. Es el lugar para intercambio de material, experiencias, apoyo y consultas, construido por el esfuerzo comunitario mediante **18295 mensajes** enviados en 2020. El canal se mantiene activo desde los comienzos de MetaDocencia, con un pico de 78 miembros activos en la semana del 27/4/2020, un pico de 40 miembros activos diarios el 21 de julio y casi 1000 mensajes enviados en diciembre. El espacio está abierto a cualquiera que desee formar parte (37% de los mensajes fueron vistos en canales abiertos) pero también permite organizar actividades de la comunidad en canales cerrados (46% de los mensajes transmitidos en estos canales, y 17% a través de mensajes directos entre participantes).
 
-Los materiales internos o públicos de MetaDocencia son compartidos mediante nuestros [repositorios de GitHub](https://github.com/MetaDocencia). Promovemos activamente el uso de licencias [Creative Commons](https://creativecommons.org/) y tenemos un [blogpost](https://metadocencia.netlify.app/post/compartirmaterialdoi/) con instrucciones sobre cómo compartir material bajo esta herramienta.
+Los materiales internos o públicos de MetaDocencia son compartidos mediante nuestros [repositorios de GitHub](https://github.com/MetaDocencia). Promovemos activamente el uso de licencias [Creative Commons](https://creativecommons.org/) y tenemos un [blogpost](/post/compartirmaterialdoi/) con instrucciones sobre cómo compartir material bajo esta herramienta.
 
 ## Participamos en muchos eventos
 
@@ -62,74 +62,74 @@ A continuación, una cronología de los muchos y diversos eventos en los que Met
 
 *   01/07/2020 - [MetaMeetup R-Ladies](https://youtu.be/lZICjcX7O0U)
     
-    En el MetaMeetup de R-Ladies, la charla **Cómo hacer una reunión virtual inolvidable (sin morir en el intento)** fue dictada por [Paola Corrales](https://metadocencia.netlify.app/authors/paocorrales/) y [Yanina Bellini Saibene](https://metadocencia.netlify.app/authors/yabellini/) con la participación en la organización de [Laura Acion](https://metadocencia.netlify.app/authors/lacion/), [Patricia Loto](https://metadocencia.netlify.app/authors/patriloto/) y [Paloma Rojas-Saunero](https://palolili.netlify.app/). Participaron 19 capítulos de R-Ladies de 8 países, con más de 100 asistentes.
+    En el MetaMeetup de R-Ladies, la charla **Cómo hacer una reunión virtual inolvidable (sin morir en el intento)** fue dictada por [Paola Corrales](/authors/paocorrales/) y [Yanina Bellini Saibene](/authors/yabellini/) con la participación en la organización de [Laura Acion](/authors/lacion/), [Patricia Loto](/authors/patriloto/) y [Paloma Rojas-Saunero](https://palolili.netlify.app/). Participaron 19 capítulos de R-Ladies de 8 países, con más de 100 asistentes.
 
 *   07/07/2020 - [useR!2020](https://www.youtube.com/watch?v=gtRntU2J3Cg)
    
-    El panel **Comunidades de práctica en Latinoamérica** contó con participación de varios de nuestros miembros, y [Yanina Bellini Saibene](https://metadocencia.netlify.app/authors/yabellini/) mencionó allí a MetaDocencia. 
+    El panel **Comunidades de práctica en Latinoamérica** contó con participación de varios de nuestros miembros, y [Yanina Bellini Saibene](/authors/yabellini/) mencionó allí a MetaDocencia. 
 
 *   17/07/2020 - [useR!2020](https://youtu.be/gDO1OphmF5Q)
 
-    [Yanina Bellini Saibene](https://metadocencia.netlify.app/authors/yabellini/) y [Greg Wilson](https://third-bit.com/) mencionan a MetaDocencia en el panel **Supporting diversity in the R community** de useR!2020. 
+    [Yanina Bellini Saibene](/authors/yabellini/) y [Greg Wilson](https://third-bit.com/) mencionan a MetaDocencia en el panel **Supporting diversity in the R community** de useR!2020. 
 
 *   23/07/2020 - [CarpentryCon](https://youtu.be/STA9DQF5J3E)
 
-    [Laura Acion](https://metadocencia.netlify.app/authors/lacion/) presenta MetaDocencia en el contexto del panel **Carpentries Instructors' Experiences from Teaching Online** 
+    [Laura Acion](/authors/lacion/) presenta MetaDocencia en el contexto del panel **Carpentries Instructors' Experiences from Teaching Online** 
 
 *   29/07/2020 - [PEARC20 (Practice & Experience in Advanced Research Computing)](https://www.slideshare.net/katehertweck/from-novice-to-expert-supporting-all-levels-of-computational-expertise-in-reproducible-research-methods)
 
-    [Kate Hertweck](https://metadocencia.netlify.app/authors/katehertweck/) menciona MetaDocencia en su charla **From Novice to Expert: Supporting All Levels of Computational Expertise in Reproducible Research Methods**, también publicada como [artículo](https://dl.acm.org/doi/abs/10.1145/3311790.3396655). 
+    [Kate Hertweck](/authors/katehertweck/) menciona MetaDocencia en su charla **From Novice to Expert: Supporting All Levels of Computational Expertise in Reproducible Research Methods**, también publicada como [artículo](https://dl.acm.org/doi/abs/10.1145/3311790.3396655). 
 
 *   14/09/2020 - [Seminarios sobre Matemática Aplicada FAMAF](https://www.youtube.com/watch?v=awZNUIPrCsQ)
 
-    [Yanina Bellini Saibene](https://metadocencia.netlify.app/authors/yabellini/) presenta MetaDocencia en su charla **Ciencias de Datos en el sector agropecuario**.
+    [Yanina Bellini Saibene](/authors/yabellini/) presenta MetaDocencia en su charla **Ciencias de Datos en el sector agropecuario**.
 
 *   29/09/2020 - [Open-source Community Call](https://docs.google.com/presentation/d/16iElrDFbh5KA2WbAiQezjRo-JS-BEkQfr-XLJpHSokc/edit?usp=sharing )
 
-    [Laura Acion](https://metadocencia.netlify.app/authors/lacion/) presenta **MetaDocencia. MetaTeaching: Teaching to Teach in Spanish** en la Open-source Community Call co-organizada por [Dryad](https://datadryad.org), [FORCE11](https://www.force11.org/) y [eLife](https://elifesciences.org/). 
+    [Laura Acion](/authors/lacion/) presenta **MetaDocencia. MetaTeaching: Teaching to Teach in Spanish** en la Open-source Community Call co-organizada por [Dryad](https://datadryad.org), [FORCE11](https://www.force11.org/) y [eLife](https://elifesciences.org/). 
 
 *   02/10/2020 - [LatinR](https://latin-r.com/cronograma/#session-5)
 
-    Taller **Introducción al ABC para enseñar online** por [Mariela Rajngewerc](https://metadocencia.netlify.app/authors/okus/) y [Yanina Bellini Saibene](https://metadocencia.netlify.app/authors/yabellini/).
+    Taller **Introducción al ABC para enseñar online** por [Mariela Rajngewerc](/authors/okus/) y [Yanina Bellini Saibene](/authors/yabellini/).
 
 *   03/10/2020 - [LatinR](https://youtu.be/n6IaftU1yjM)
 
-    Taller **Generando tutoriales interactivos con el paquete learnr** por [Yanina Bellini Saibene](https://metadocencia.netlify.app/authors/yabellini/) y [Paola Corrales](https://metadocencia.netlify.app/authors/paocorrales/). 
+    Taller **Generando tutoriales interactivos con el paquete learnr** por [Yanina Bellini Saibene](/authors/yabellini/) y [Paola Corrales](/authors/paocorrales/). 
 
 *   22/10/2020 - [Open Life Science](https://openlifesci.org/ols-2)
 
-    Presentación interna para la segunda cohorte de **Open Life Science** por [Laura Acion](https://metadocencia.netlify.app/authors/lacion/).
+    Presentación interna para la segunda cohorte de **Open Life Science** por [Laura Acion](/authors/lacion/).
 
 *   27/10/2020 - [IEEE International Conference on Image Processing](https://youtu.be/at_e0b_M118)
 
-    [Laura Acion](https://metadocencia.netlify.app/authors/lacion/) presenta MetaDocencia en su charla **Educational Communities of Practice for an Inclusive Artificial Intelligence** 
+    [Laura Acion](/authors/lacion/) presenta MetaDocencia en su charla **Educational Communities of Practice for an Inclusive Artificial Intelligence** 
 
 *   02/11/2020 - [XV Jornadas de Informática en Salud](https://youtu.be/e9ydd-jXNJk)
 
-    [Paloma Rojas-Saunero](https://palolili.netlify.app/) presenta Metadocencia en su charla **Comunidades internacionales para el avance de la ciencia de datos de salud en América Latina** compartida con [Jesica Formoso](https://jformoso.netlify.app/) y con asistencia de [Laura Acion](https://metadocencia.netlify.app/authors/lacion/).
+    [Paloma Rojas-Saunero](https://palolili.netlify.app/) presenta Metadocencia en su charla **Comunidades internacionales para el avance de la ciencia de datos de salud en América Latina** compartida con [Jesica Formoso](https://jformoso.netlify.app/) y con asistencia de [Laura Acion](/authors/lacion/).
 
 *   23/10/2020 - [Plataforma de Asistencia Estadística INTA](https://docs.google.com/presentation/d/1jFA5xQ0i5qdSv-N3wktu2ZqHaXgtJh5Ue_CIKTWQCzY/edit?usp=sharing)
 
-    [Yanina Bellini Saibene](https://metadocencia.netlify.app/authors/yabellini/) presenta a MetaDocencia en su charla **Comunidades de práctica para I+D y T+E: R y colegas** para la Plataforma de Asistencia Estadística del [INTA](https://www.argentina.gob.ar/inta) y la [Red INTAJoven](https://twitter.com/IntaJoven). 
+    [Yanina Bellini Saibene](/authors/yabellini/) presenta a MetaDocencia en su charla **Comunidades de práctica para I+D y T+E: R y colegas** para la Plataforma de Asistencia Estadística del [INTA](https://www.argentina.gob.ar/inta) y la [Red INTAJoven](https://twitter.com/IntaJoven). 
 
 *   12/11/2020 - [NoviembreHD](https://youtu.be/7faW466eccM )
 
-    Charla **Una experiencia en comunidades de práctica de Software, Ciencia y Datos** por [Yanina Bellini Saibene](https://metadocencia.netlify.app/authors/yabellini/), donde menciona la experiencia de crear una nueva comunidad como MetaDocencia. 
+    Charla **Una experiencia en comunidades de práctica de Software, Ciencia y Datos** por [Yanina Bellini Saibene](/authors/yabellini/), donde menciona la experiencia de crear una nueva comunidad como MetaDocencia. 
 
 *   12/11/2020 - [OpenEducationConference](https://docs.google.com/presentation/d/1NwpAqtRuPS2Z8Gj0odbA_krihUUfat4iI8Wn3p0VbuE/edit?usp=sharing)
 
-    La charla **MetaDocencia. Volunteer Community Building for Teaching in Spanish, Online, and on Short Notice** fue presentada por [Paola Corrales](https://metadocencia.netlify.app/authors/paocorrales/), con asistencia de [Laura Acion](https://metadocencia.netlify.app/authors/lacion/) y [Nicolás Palopoli](https://metadocencia.netlify.app/authors/npalopoli/).  
+    La charla **MetaDocencia. Volunteer Community Building for Teaching in Spanish, Online, and on Short Notice** fue presentada por [Paola Corrales](/authors/paocorrales/), con asistencia de [Laura Acion](/authors/lacion/) y [Nicolás Palopoli](/authors/npalopoli/).  
 
 *   17/11/2020 - [PyConAR](https://youtu.be/wDDJn7Q7_T0)
 
-    [Mariela Rajngewerc](https://metadocencia.netlify.app/authors/okus/) y [Patricia Loto](https://metadocencia.netlify.app/authors/patriloto/), con ayuda de [Nicolás Palopoli](https://metadocencia.netlify.app/authors/npalopoli/), presentan la charla **Buenas prácticas para enseñar programación online**.
+    [Mariela Rajngewerc](/authors/okus/) y [Patricia Loto](/authors/patriloto/), con ayuda de [Nicolás Palopoli](/authors/npalopoli/), presentan la charla **Buenas prácticas para enseñar programación online**.
 
 
 ## Nos dijeron muchas cosas lindas
 
 A través de las encuestas post-cursos, el correo electronico y nuestra cuenta de Twitter recibimos muchos mensajes de cariño y agradecimiento, que nos ayudaron muchísimo a valorar y sostener el esfuerzo que pusimos en MetaDocencia. ¡Gracias por tanto amor! 
 
-_"El curso fue excelente. Me devolvieron el impulso de enseñar. Odiaba mucho todo acerca de tener que enseñar en línea, pero me mostraron que se puede hacer algo agradable. Ni siquiera podía imaginar la posibilidad de que esto fuera factible. Enseñar en línea puede ser mucho más humano de lo que podría haber imaginado.”_  -- Emmanuel Iarussi, participante de nuestro curso [Introducción al ABC para enseñar online](https://metadocencia.netlify.app/cursos/abc-online/intro-abc/) 
+_"El curso fue excelente. Me devolvieron el impulso de enseñar. Odiaba mucho todo acerca de tener que enseñar en línea, pero me mostraron que se puede hacer algo agradable. Ni siquiera podía imaginar la posibilidad de que esto fuera factible. Enseñar en línea puede ser mucho más humano de lo que podría haber imaginado.”_  -- Emmanuel Iarussi, participante de nuestro curso [Introducción al ABC para enseñar online](/cursos/abc-online/intro-abc/) 
 
 Les compartimos abajo algunos tweets que nos llenaron de alegría.
 
