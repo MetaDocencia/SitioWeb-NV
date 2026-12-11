@@ -190,7 +190,7 @@ sections:
     content:
       title: "Confían en MetaDocencia"
       text: |
-        {{< people_list group="Confían en MetaDocencia" columns=10 gapx="8rem" gapy="3rem" >}}
+        {{< people_list group="Confían en MetaDocencia" columns=11 gapx="8rem" gapy="3rem" >}}
         
   # ===== CTA final =====
   - block: markdown
