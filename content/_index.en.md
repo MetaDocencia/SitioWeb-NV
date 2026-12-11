@@ -178,7 +178,7 @@ sections:
     content:
       title: "They Trust MetaDocencia"
       text: |
-        {{< people_list group="trust" columns=10 gapx="8rem" gapy="3rem" >}}
+        {{< people_list group="trust" columns=11 gapx="8rem" gapy="3rem" >}}
         
   # ===== CTA final =====
   - block: markdown
