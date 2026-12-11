@@ -31,7 +31,7 @@ sections:
 
         <div class="mt-4 space-y-2 text-center">
           <p class="text-white/95 text-base md:text-lg">
-            <a href="https://mdnv.netlify.app/post/origenmd/" class="underline font-semibold text-white">Lee cómo nació MetaDocencia</a> por nuestra Co-Directora, Laura Ación.
+            <a href="/post/origenmd/" class="underline font-semibold text-white">Lee cómo nació MetaDocencia</a> por nuestra Co-Directora, Laura Ación.
           </p>
         </div>
     design:
@@ -148,6 +148,13 @@ sections:
               font-size: 0.9rem !important;
             }
           }
+
+          /* ===== Confían en MetaDocencia: 11 logos en una sola fila en pantallas grandes ===== */
+          @media (min-width: 1280px) {
+            section#confian .grid {
+              grid-template-columns: repeat(11, minmax(0, 1fr)) !important;
+            }
+          }
         </style>
 
   # --- Equipo y CA ---
@@ -180,7 +187,7 @@ sections:
     content:
       title: "Confían en MetaDocencia"
       text: |
-        {{< people_list group="Confían en MetaDocencia" columns=10 gapx="8rem" gapy="3rem" >}}
+        {{< people_list group="Confían en MetaDocencia" columns=11 gapx="8rem" gapy="3rem" >}}
 
   # --- Colaboraron con MetaDocencia ---
   - block: markdown
