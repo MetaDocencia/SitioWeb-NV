@@ -1,0 +1,118 @@
+{{ define "main" }}
+{{/*
+  Portada del Blog (/post/ y /en/post/) con hero de foto + título.
+  Ubicación en el repo: layouts/post/list.html
+  Foto: assets/media/blog-hero.jpg (si no existe, el hero se muestra sin foto).
+  Para cambiar la foto o el subtítulo, editar content/post/_index.md:
+    hero_image: "media/blog-hero.jpg"
+    subtitle: "..."
+*/}}
+
+{{ $es := ne .Site.Language.Lang "en" }}
+{{ $imgPath := .Params.hero_image | default "media/blog-hero.jpg" }}
+{{ $img := resources.Get $imgPath }}
+
+<!-- HERO -->
+<header class="md-blog-hero{{ if not $img }} md-blog-hero--sin-foto{{ end }}">
+  {{ with $img }}
+    {{ $big := .Fill "2000x900 webp q80 Center" }}
+    {{ $small := .Fill "900x700 webp q78 Center" }}
+    <img class="md-blog-hero__img"
+         src="{{ $big.RelPermalink }}"
+         srcset="{{ $small.RelPermalink }} 900w, {{ $big.RelPermalink }} 2000w"
+         sizes="100vw"
+         alt="" aria-hidden="true" fetchpriority="high">
+  {{ end }}
+  <div class="md-blog-hero__velo"></div>
+  <div class="md-blog-hero__contenido">
+    <h1 class="md-blog-hero__titulo">{{ .Title | default "Blog" }}</h1>
+    {{ with .Params.subtitle }}<p class="md-blog-hero__bajada">{{ . }}</p>{{ end }}
+  </div>
+</header>
+
+<!-- LISTADO -->
+{{ $pag := .Paginate .RegularPagesRecursive }}
+<section class="md-blog-lista">
+  {{ with .Content }}<div class="prose dark:prose-invert max-w-none md-blog-intro">{{ . }}</div>{{ end }}
+
+  {{ range $pag.Pages }}
+    <article class="md-blog-item">
+      <time class="md-blog-item__fecha" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+      <h2 class="md-blog-item__titulo"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <div class="md-blog-item__meta">
+        <span>{{ .ReadingTime }} min</span>
+        {{ with .GetTerms "authors" }}
+          <span>·</span>
+          <span>{{ range $i, $a := . }}{{ if $i }}, {{ end }}<a href="{{ $a.RelPermalink }}">{{ $a.LinkTitle }}</a>{{ end }}</span>
+        {{ end }}
+      </div>
+      {{ $resumen := .Params.summary | default (.Summary | plainify | truncate 260) }}
+      {{ with $resumen }}<p class="md-blog-item__resumen">{{ . }}</p>{{ end }}
+    </article>
+  {{ end }}
+
+  <!-- Paginación -->
+  {{ if gt $pag.TotalPages 1 }}
+    <nav class="md-blog-pag" aria-label="{{ if $es }}Paginación{{ else }}Pagination{{ end }}">
+      {{ if $pag.HasPrev }}
+        <a href="{{ $pag.Prev.URL }}">← {{ if $es }}anterior{{ else }}previous{{ end }}</a>
+      {{ else }}
+        <span class="md-blog-pag__off">← {{ if $es }}anterior{{ else }}previous{{ end }}</span>
+      {{ end }}
+      {{ range $pag.Pagers }}
+        {{ if eq . $pag }}
+          <span class="md-blog-pag__actual" aria-current="page">{{ .PageNumber }}</span>
+        {{ else }}
+          <a href="{{ .URL }}">{{ .PageNumber }}</a>
+        {{ end }}
+      {{ end }}
+      {{ if $pag.HasNext }}
+        <a href="{{ $pag.Next.URL }}">{{ if $es }}siguiente{{ else }}next{{ end }} →</a>
+      {{ else }}
+        <span class="md-blog-pag__off">{{ if $es }}siguiente{{ else }}next{{ end }} →</span>
+      {{ end }}
+    </nav>
+  {{ end }}
+</section>
+
+<style>
+  /* ---------- Hero ---------- */
+  .md-blog-hero{position:relative;display:flex;align-items:flex-end;min-height:clamp(240px,38vw,420px);overflow:hidden;background:#1f3b57;color:#fff}
+  .md-blog-hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+  .md-blog-hero__velo{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,20,35,.72) 0%,rgba(10,20,35,.35) 45%,rgba(10,20,35,.05) 100%)}
+  .md-blog-hero--sin-foto .md-blog-hero__velo{display:none}
+  .md-blog-hero__contenido{position:relative;width:100%;max-width:56rem;margin:0 auto;padding:0 1.5rem clamp(1.75rem,4vw,3rem)}
+  .md-blog-hero__titulo{margin:0;font-size:clamp(2.5rem,6vw,4rem);line-height:1.05;font-weight:800;letter-spacing:-.02em;color:#fff}
+  .md-blog-hero__bajada{margin:.75rem 0 0;max-width:40rem;font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.5;color:rgba(255,255,255,.9)}
+
+  /* ---------- Listado ---------- */
+  .md-blog-lista{max-width:56rem;margin:0 auto;padding:2.5rem 1.5rem 4rem}
+  .md-blog-intro{margin-bottom:1.5rem}
+  .md-blog-item{padding:1.75rem 0;border-bottom:1px solid rgba(0,0,0,.08)}
+  .md-blog-item:first-of-type{padding-top:.5rem}
+  .md-blog-item__fecha{font-size:.85rem;color:#6b7280}
+  .md-blog-item__titulo{margin:.35rem 0 .4rem;font-size:clamp(1.3rem,2.4vw,1.6rem);line-height:1.25;font-weight:700}
+  .md-blog-item__titulo a{color:inherit;text-decoration:none}
+  .md-blog-item__titulo a:hover{text-decoration:underline;text-underline-offset:3px}
+  .md-blog-item__meta{display:flex;flex-wrap:wrap;gap:.35rem;font-size:.85rem;color:#6b7280}
+  .md-blog-item__meta a{color:inherit}
+  .md-blog-item__meta a:hover{color:#111827}
+  .md-blog-item__resumen{margin:.75rem 0 0;line-height:1.6;color:#374151}
+
+  /* ---------- Paginación ---------- */
+  .md-blog-pag{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem;margin-top:2.5rem;font-size:.95rem}
+  .md-blog-pag a,.md-blog-pag span{padding:.35rem .7rem;border-radius:.4rem;text-decoration:none}
+  .md-blog-pag a{color:inherit}
+  .md-blog-pag a:hover{background:rgba(0,0,0,.06)}
+  .md-blog-pag__actual{font-weight:700;background:rgba(0,0,0,.08)}
+  .md-blog-pag__off{opacity:.4}
+
+  /* ---------- Modo oscuro ---------- */
+  .dark .md-blog-item{border-bottom-color:rgba(255,255,255,.1)}
+  .dark .md-blog-item__fecha,.dark .md-blog-item__meta{color:#9ca3af}
+  .dark .md-blog-item__meta a:hover{color:#f3f4f6}
+  .dark .md-blog-item__resumen{color:#d1d5db}
+  .dark .md-blog-pag a:hover{background:rgba(255,255,255,.08)}
+  .dark .md-blog-pag__actual{background:rgba(255,255,255,.12)}
+</style>
+{{ end }}
