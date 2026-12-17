@@ -10,8 +10,8 @@ tags:
 categories:
   - Institucional
 authors:
-  - julian-buede
-  - nicolas-palopoli
+  - jbuede
+  - npalopoli
   - irene-vazano
 ---
 
