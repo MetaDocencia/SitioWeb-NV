@@ -20,4 +20,6 @@ Our heartfelt thanks to the 6,500+ people who engage with, contribute to, and am
 
 <!-- COMPLETAR when the DOI is ready: Find the full report also on Zenodo: https://doi.org/10.5281/zenodo.XXXXXXX -->
 
-<iframe src="https://docs.google.com/presentation/d/19i5aJKylKiEJ0REsHOgc4fnOelKaPV_AB0c6IHzu-cU/embed" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<div style="position:relative;width:100%;height:0;padding-bottom:calc(56.25% + 37px);overflow:hidden;">
+  <iframe src="https://docs.google.com/presentation/d/19i5aJKylKiEJ0REsHOgc4fnOelKaPV_AB0c6IHzu-cU/embed" title="MetaDocencia 2026 Report (slides)" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+</div>

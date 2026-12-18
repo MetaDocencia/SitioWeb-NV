@@ -23,4 +23,6 @@ Nuestra sincera gratitud a las más de 6.500 personas que participan, contribuye
 
 <!-- COMPLETAR cuando esté el DOI: Encuentra el reporte completo también en Zenodo: https://doi.org/10.5281/zenodo.XXXXXXX -->
 
-<iframe src="https://docs.google.com/presentation/d/1V_FOmIUctVDa-klf5nGIzv7aN4cqh5xq21n01oL_KTw/embed" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<div style="position:relative;width:100%;height:0;padding-bottom:calc(56.25% + 37px);overflow:hidden;">
+  <iframe src="https://docs.google.com/presentation/d/1V_FOmIUctVDa-klf5nGIzv7aN4cqh5xq21n01oL_KTw/embed" title="Reporte 2026 de MetaDocencia (presentación)" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+</div>
